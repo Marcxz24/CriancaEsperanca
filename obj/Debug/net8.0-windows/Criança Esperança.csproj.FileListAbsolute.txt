@@ -1,0 +1,16 @@
+C:\Users\Administrador\Documents\Estudos de Programação CSharp\CriancaEsperanca\Criança Esperança\bin\Debug\net8.0-windows\Criança Esperança.exe
+C:\Users\Administrador\Documents\Estudos de Programação CSharp\CriancaEsperanca\Criança Esperança\bin\Debug\net8.0-windows\Criança Esperança.deps.json
+C:\Users\Administrador\Documents\Estudos de Programação CSharp\CriancaEsperanca\Criança Esperança\bin\Debug\net8.0-windows\Criança Esperança.runtimeconfig.json
+C:\Users\Administrador\Documents\Estudos de Programação CSharp\CriancaEsperanca\Criança Esperança\bin\Debug\net8.0-windows\Criança Esperança.dll
+C:\Users\Administrador\Documents\Estudos de Programação CSharp\CriancaEsperanca\Criança Esperança\bin\Debug\net8.0-windows\Criança Esperança.pdb
+C:\Users\Administrador\Documents\Estudos de Programação CSharp\CriancaEsperanca\Criança Esperança\obj\Debug\net8.0-windows\Criança Esperança.csproj.GenerateResource.cache
+C:\Users\Administrador\Documents\Estudos de Programação CSharp\CriancaEsperanca\Criança Esperança\obj\Debug\net8.0-windows\Criança Esperança.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrador\Documents\Estudos de Programação CSharp\CriancaEsperanca\Criança Esperança\obj\Debug\net8.0-windows\Criança Esperança.AssemblyInfoInputs.cache
+C:\Users\Administrador\Documents\Estudos de Programação CSharp\CriancaEsperanca\Criança Esperança\obj\Debug\net8.0-windows\Criança Esperança.AssemblyInfo.cs
+C:\Users\Administrador\Documents\Estudos de Programação CSharp\CriancaEsperanca\Criança Esperança\obj\Debug\net8.0-windows\Criança Esperança.csproj.CoreCompileInputs.cache
+C:\Users\Administrador\Documents\Estudos de Programação CSharp\CriancaEsperanca\Criança Esperança\obj\Debug\net8.0-windows\Criança Esperança.dll
+C:\Users\Administrador\Documents\Estudos de Programação CSharp\CriancaEsperanca\Criança Esperança\obj\Debug\net8.0-windows\refint\Criança Esperança.dll
+C:\Users\Administrador\Documents\Estudos de Programação CSharp\CriancaEsperanca\Criança Esperança\obj\Debug\net8.0-windows\Criança Esperança.pdb
+C:\Users\Administrador\Documents\Estudos de Programação CSharp\CriancaEsperanca\Criança Esperança\obj\Debug\net8.0-windows\Criança Esperança.genruntimeconfig.cache
+C:\Users\Administrador\Documents\Estudos de Programação CSharp\CriancaEsperanca\Criança Esperança\obj\Debug\net8.0-windows\ref\Criança Esperança.dll
+C:\Users\Administrador\Documents\Estudos de Programação CSharp\CriancaEsperanca\Criança Esperança\obj\Debug\net8.0-windows\Criança_Esperança.FrmCriancaEsperanca.resources
